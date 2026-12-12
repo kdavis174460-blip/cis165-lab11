@@ -39,7 +39,7 @@ int main()
     
     for (int i = 0; i < SIZE / 2; i++)
     {
-        int temp = numbers[i];
+        int temp = numbers[i]; 
         numbers[i] = numbers[SIZE - 1 - i];
         numbers[SIZE - 1 - i] = temp;
     }
