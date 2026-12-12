@@ -4,7 +4,7 @@ I used Replit to help me create the random generator for this program and to tho
 
 2.) One decision: Describe one suggestion, correction, or design decision and explain what you accepted, changed, or rejected.
 
-One suggestion I used was making sure it stops at the midpoint so it does not reverse the array twice. The reason I accepted these suggestions was to make sure I followed the directions in order for the program to function properly.
+One suggestion I used was making sure it stops at the midpoint so it does not reverse the array twice. The reason I accepted this suggestion  to make sure I followed the directions in order for the program to function properly.
 
 3.) Verification: Identify a specific output comparison, test, warning, or compiler result you used.
 
