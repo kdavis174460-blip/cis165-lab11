@@ -29,7 +29,6 @@ Restored it back to its original values, even though the test table also records
 # Explanation 
 **How do you pair the left and right indices, and where does your loop stop?**
 The left indices starts at zero and increases by one each time while the right indices starts at the last position. The loop stops when i	reaches half the array size because all necessary pairs have been swapped. 
-
 **Trace the first two swaps in the nine-element example.**
 Starting array: [1,4,9,16,9,7,4,9,11]
 Then it swaps index 0(value 1) with index 8 (value 11)
